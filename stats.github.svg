@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KMohZaid&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 14, Total Contributions: 4739, Total Commits  : 2798, Total PRs: 115, Total PRs Merged: 78, Merged PRs Percentage: 67.83, Total PRs Reviewed: 9, Total Issues: 60, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 35, Contributed to (all time): 77</desc>
+        <desc id="descId">Total Stars Earned: 14, Total Contributions: 4742, Total Commits  : 2807, Total PRs: 115, Total PRs Merged: 80, Merged PRs Percentage: 69.57, Total PRs Reviewed: 9, Total Issues: 60, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 35, Contributed to (all time): 77</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 92.3474756408299;
+        stroke-dashoffset: 92.3100196990623;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >78</text>
+      >80</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >67.83 %</text>
+      >69.57 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
