@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KMohZaid&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 14, Total Contributions: 4830, Total Commits  : 2895, Total PRs: 115, Total PRs Merged: 80, Merged PRs Percentage: 69.57, Total PRs Reviewed: 9, Total Issues: 61, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 36, Contributed to (all time): 78</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Contributions: 4832, Total Commits  : 2898, Total PRs: 116, Total PRs Merged: 80, Merged PRs Percentage: 68.97, Total PRs Reviewed: 9, Total Issues: 61, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 36, Contributed to (all time): 78</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 91.79850752633057;
+        stroke-dashoffset: 92.69886204895477;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >14</text>
+      >13</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >115</text>
+      >116</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >69.57 %</text>
+      >68.97 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
