@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KMohZaid&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Contributions: 4932, Total Commits  : 3003, Total PRs: 116, Total PRs Merged: 80, Merged PRs Percentage: 68.97, Total PRs Reviewed: 9, Total Issues: 63, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 37, Contributed to (all time): 79</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Contributions: 4947, Total Commits  : 3018, Total PRs: 116, Total PRs Merged: 80, Merged PRs Percentage: 68.97, Total PRs Reviewed: 9, Total Issues: 63, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 37, Contributed to (all time): 79</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 92.09619806300549;
+        stroke-dashoffset: 92.04215294323544;
       }
     }
   
