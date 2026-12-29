@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KMohZaid&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Contributions: 5027, Total Commits  : 3100, Total PRs: 119, Total PRs Merged: 81, Merged PRs Percentage: 68.07, Total PRs Reviewed: 9, Total Issues: 64, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 40, Contributed to (all time): 82</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Contributions: 5147, Total Commits  : 3222, Total PRs: 119, Total PRs Merged: 83, Merged PRs Percentage: 69.75, Total PRs Reviewed: 9, Total Issues: 64, Total Discussions Started: 2, Total Discussions Answered: 0, PRs Commented: 17, PRs Reviewed: 11, Issues Commented: 31, Contributed to (last year): 40, Contributed to (all time): 82</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 91.19434696019043;
+        stroke-dashoffset: 90.85015239364131;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="contributions"
-      >5k</text>
+      >5.1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >3.1k</text>
+      >3.2k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >81</text>
+      >83</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >68.07 %</text>
+      >69.75 %</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
